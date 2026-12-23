@@ -1,0 +1,5 @@
+<resources>
+<string name="app_name">PULSE Widgets</string>
+<string name="lesson_widget_desc">Следующий урок</string>
+<string name="news_widget_desc">Последние новости</string>
+</resources>
